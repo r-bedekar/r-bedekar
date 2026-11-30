@@ -5,6 +5,7 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| tar | After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry | [GHSA-qm2x-gh7j-rqqf](https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf) |
 | brace-expansion | Unbounded parsing and expansion work causes CPU denial of service | [GHSA-6jwq-xf8q-xcwh](https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6jwq-xf8q-xcwh) |
 | amqplib | Malicious broker can crash the client (frameMax below minimum) and incoming frame sizes are never checked | [GHSA-37f9-7m79-6866](https://github.com/amqp-node/amqplib/security/advisories/GHSA-37f9-7m79-6866) |
 | authentik | Federated JWTs matched to existing users by username | [GHSA-6v2c-352p-ghmw](https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw) |

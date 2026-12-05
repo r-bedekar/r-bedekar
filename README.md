@@ -11,6 +11,7 @@ privately to maintainers and published only after a fix ships.
 | openiddict | Token invalidation bypass due to a race condition in the OpenIddict server stack (fixed in 7.10.1) | [GHSA-7rcv-637m-gmc3](https://github.com/openiddict/openiddict-core/security/advisories/GHSA-7rcv-637m-gmc3) |
 | jsonata | $spread takes built-in and registered functions apart, so a registered function can be called without its signature | [GHSA-hq59-fr42-mc8m](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-hq59-fr42-mc8m) |
 | jsonata | Code execution via the transform operator leaking interpreter internals (the 1.8 line, fixed in 1.8.12) | [GHSA-3x2j-862j-x779](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779) |
+| brotli | Integer overflow in the bundled Brotli C library (CVE-2020-8927; analyst credit) | [GHSA-5v8v-66v8-mwm7](https://github.com/advisories/GHSA-5v8v-66v8-mwm7) |
 | tar | After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry | [GHSA-qm2x-gh7j-rqqf](https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf) |
 | brace-expansion | Unbounded parsing and expansion work causes CPU denial of service | [GHSA-6jwq-xf8q-xcwh](https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6jwq-xf8q-xcwh) |
 | amqplib | Malicious broker can crash the client (frameMax below minimum) and incoming frame sizes are never checked | [GHSA-37f9-7m79-6866](https://github.com/amqp-node/amqplib/security/advisories/GHSA-37f9-7m79-6866) |

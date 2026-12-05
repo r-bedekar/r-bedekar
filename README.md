@@ -24,8 +24,8 @@ privately to maintainers and published only after a fix ships.
   GHSA-9f32-98m9-4jx3 (Critical).
   https://github.com/ethersphere/bee-js/security/advisories/GHSA-9f32-98m9-4jx3
 
-22 entries in the OpenSSF malicious-packages database (ossf/malicious-packages),
-all npm, 15 as finder and 7 as analyst, July to October 2026. Found through
+23 entries in the OpenSSF malicious-packages database (ossf/malicious-packages),
+all npm, 15 as finder and 8 as analyst, July to November 2026. Found through
 ChainGate, supply chain threat detection for the npm ecosystem.
 
 | OSV id | package | role | published |
@@ -52,3 +52,4 @@ ChainGate, supply chain threat detection for the npm ecosystem.
 | [MAL-2026-18369](https://osv.dev/vulnerability/MAL-2026-18369) | mui-wrapper-x-date-pickers | analyst | 2026-10-29 |
 | [MAL-2026-18370](https://osv.dev/vulnerability/MAL-2026-18370) | mw-communication-client | analyst | 2026-10-29 |
 | [MAL-2026-18371](https://osv.dev/vulnerability/MAL-2026-18371) | mw-test-utils | analyst | 2026-10-29 |
+| [MAL-2026-20107](https://osv.dev/vulnerability/MAL-2026-20107) | vant | analyst | 2026-11-17 |

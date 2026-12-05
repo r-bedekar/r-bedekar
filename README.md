@@ -5,6 +5,7 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| undici | TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5) | [PR #6332](https://github.com/nodejs/undici/pull/6332) |
 | wiki.js | Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8) | [GHSA-hxh2-wvcj-rmr6](https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6) |
 | wiki.js | Users denied a page can still read its comments and annotated passages, and post on it | [GHSA-j3q8-5rjm-f7jv](https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv) |
 | openiddict | Token invalidation bypass due to a race condition in the OpenIddict server stack (fixed in 7.10.1) | [GHSA-7rcv-637m-gmc3](https://github.com/openiddict/openiddict-core/security/advisories/GHSA-7rcv-637m-gmc3) |

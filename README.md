@@ -5,6 +5,8 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| wiki.js | Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8) | [GHSA-hxh2-wvcj-rmr6](https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6) |
+| wiki.js | Users denied a page can still read its comments and annotated passages, and post on it | [GHSA-j3q8-5rjm-f7jv](https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv) |
 | openiddict | Token invalidation bypass due to a race condition in the OpenIddict server stack (fixed in 7.10.1) | [GHSA-7rcv-637m-gmc3](https://github.com/openiddict/openiddict-core/security/advisories/GHSA-7rcv-637m-gmc3) |
 | jsonata | $spread takes built-in and registered functions apart, so a registered function can be called without its signature | [GHSA-hq59-fr42-mc8m](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-hq59-fr42-mc8m) |
 | jsonata | Code execution via the transform operator leaking interpreter internals (the 1.8 line, fixed in 1.8.12) | [GHSA-3x2j-862j-x779](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779) |

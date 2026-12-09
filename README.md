@@ -5,6 +5,8 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| composer | Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4) | [GHSA-9hpw-685q-356f](https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f) |
+| composer | A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34) | [PR #13328](https://github.com/composer/composer/pull/13328) |
 | undici | TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5) | [PR #6332](https://github.com/nodejs/undici/pull/6332) |
 | wiki.js | Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8) | [GHSA-hxh2-wvcj-rmr6](https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6) |
 | wiki.js | Users denied a page can still read its comments and annotated passages, and post on it | [GHSA-j3q8-5rjm-f7jv](https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv) |

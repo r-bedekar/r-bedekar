@@ -5,6 +5,7 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| pnpm | pnpm 12.25.x installs package files after an end-of-archive marker where npm stops reading (fixed in 12.26.0) | [GHSA-pr7v-3fmr-r8wp](https://github.com/pnpm/pnpm/security/advisories/GHSA-pr7v-3fmr-r8wp) |
 | composer | Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4) | [GHSA-9hpw-685q-356f](https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f) |
 | composer | A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34) | [PR #13328](https://github.com/composer/composer/pull/13328) |
 | undici | TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5) | [PR #6332](https://github.com/nodejs/undici/pull/6332) |

@@ -29,8 +29,8 @@ privately to maintainers and published only after a fix ships.
   GHSA-9f32-98m9-4jx3 (Critical).
   https://github.com/ethersphere/bee-js/security/advisories/GHSA-9f32-98m9-4jx3
 
-23 entries in the OpenSSF malicious-packages database (ossf/malicious-packages),
-all npm, 15 as finder and 8 as analyst, July to November 2026. Found through
+30 entries in the OpenSSF malicious-packages database (ossf/malicious-packages),
+all npm, 15 as finder and 15 as analyst, July to December 2026. Found through
 ChainGate, supply chain threat detection for the npm ecosystem.
 
 | OSV id | package | role | published |
@@ -58,3 +58,10 @@ ChainGate, supply chain threat detection for the npm ecosystem.
 | [MAL-2026-18370](https://osv.dev/vulnerability/MAL-2026-18370) | mw-communication-client | analyst | 2026-10-29 |
 | [MAL-2026-18371](https://osv.dev/vulnerability/MAL-2026-18371) | mw-test-utils | analyst | 2026-10-29 |
 | [MAL-2026-20107](https://osv.dev/vulnerability/MAL-2026-20107) | vant | analyst | 2026-11-17 |
+| [MAL-2026-21824](https://osv.dev/vulnerability/MAL-2026-21824) | @habibicox10/zapo-id | analyst | 2026-12-11 |
+| [MAL-2026-21825](https://osv.dev/vulnerability/MAL-2026-21825) | @rizzkezi/baileys | analyst | 2026-12-10 |
+| [MAL-2026-21826](https://osv.dev/vulnerability/MAL-2026-21826) | arslanmd-baileys | analyst | 2026-12-12 |
+| [MAL-2026-21827](https://osv.dev/vulnerability/MAL-2026-21827) | danzvip | analyst | 2026-12-10 |
+| [MAL-2026-21828](https://osv.dev/vulnerability/MAL-2026-21828) | @dead.internet.company/hal-assistant | analyst | 2026-12-13 |
+| [MAL-2026-21829](https://osv.dev/vulnerability/MAL-2026-21829) | @gwnshop/zapo | analyst | 2026-12-10 |
+| [MAL-2026-21830](https://osv.dev/vulnerability/MAL-2026-21830) | @l4sagna/hal-assistant | analyst | 2026-12-13 |

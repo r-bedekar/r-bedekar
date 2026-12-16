@@ -5,6 +5,8 @@ privately to maintainers and published only after a fix ships.
 
 | package | title | advisory |
 |---|---|---|
+| tomcat | AJP response mix-up: a large non-blocking write could split a response body into the next request on the connection, possibly leaking data from one response to the next (Important, fixed in 11.0.30) | [CVE-2026-135281](https://tomcat.apache.org/security-11.html) |
+| malcontent | Tar trailing data dropped unscanned on three header forms (incomplete fix of GHSA-fhhv-5r7x-fgjw, fixed in 1.28.5) | [GHSA-v8jw-p278-f9xq](https://github.com/chainguard-dev/malcontent/security/advisories/GHSA-v8jw-p278-f9xq) |
 | dropbear | authorized_keys permitopen did not restrict Unix stream forwards (direct-streamlocal): a key limited to one host and port could open any Unix socket the account can reach (fixed in 2026.95) | [PR #505](https://github.com/mkj/dropbear/pull/505) |
 | pnpm | pnpm 12.25.x installs package files after an end-of-archive marker where npm stops reading (fixed in 12.26.0) | [GHSA-pr7v-3fmr-r8wp](https://github.com/pnpm/pnpm/security/advisories/GHSA-pr7v-3fmr-r8wp) |
 | composer | Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4) | [GHSA-9hpw-685q-356f](https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f) |

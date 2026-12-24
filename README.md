@@ -3,34 +3,35 @@
 Vulnerability research on widely used open source packages, reported
 privately to maintainers and published only after a fix ships.
 
-| package | title | advisory |
-|---|---|---|
-| outline | Share page HTML for bot User-Agents carries comment ids and commenter user ids (fixed in 1.14.0) | [GHSA-q3c4-q79x-38wx](https://github.com/outline/outline/security/advisories/GHSA-q3c4-q79x-38wx) |
-| pdm | pdm sync installs a cached wheel built from an sdist whose hash does not match pdm.lock (fixed in 2.30.0) | [GHSA-vcxp-929v-g84h](https://github.com/pdm-project/pdm/security/advisories/GHSA-vcxp-929v-g84h) |
-| tomcat | AJP response mix-up: a large non-blocking write could split a response body into the next request on the connection, possibly leaking data from one response to the next (Important, fixed in 11.0.30) | [CVE-2026-135281](https://tomcat.apache.org/security-11.html) |
-| malcontent | Tar trailing data dropped unscanned on three header forms (incomplete fix of GHSA-fhhv-5r7x-fgjw, fixed in 1.28.5) | [GHSA-v8jw-p278-f9xq](https://github.com/chainguard-dev/malcontent/security/advisories/GHSA-v8jw-p278-f9xq) |
-| dropbear | authorized_keys permitopen did not restrict Unix stream forwards (direct-streamlocal): a key limited to one host and port could open any Unix socket the account can reach (fixed in 2026.95) | [PR #505](https://github.com/mkj/dropbear/pull/505) |
-| pnpm | pnpm 12.25.x installs package files after an end-of-archive marker where npm stops reading (fixed in 12.26.0) | [GHSA-pr7v-3fmr-r8wp](https://github.com/pnpm/pnpm/security/advisories/GHSA-pr7v-3fmr-r8wp) |
-| composer | Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4) | [GHSA-9hpw-685q-356f](https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f) |
-| composer | A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34) | [PR #13328](https://github.com/composer/composer/pull/13328) |
-| undici | TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5) | [PR #6332](https://github.com/nodejs/undici/pull/6332) |
-| wiki.js | Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8) | [GHSA-hxh2-wvcj-rmr6](https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6) |
+<table>
+<tr><th width="130" align="left">package</th><th width="500" align="left">title</th><th width="220" align="left">advisory</th></tr>
+<tr><td width="130">outline</td><td width="500">Share page HTML for bot User-Agents carries comment ids and commenter user ids (fixed in 1.14.0)</td><td width="220"><a href="https://github.com/outline/outline/security/advisories/GHSA-q3c4-q79x-38wx">GHSA-q3c4-q79x-38wx</a></td></tr>
+<tr><td width="130">pdm</td><td width="500">pdm sync installs a cached wheel built from an sdist whose hash does not match pdm.lock (fixed in 2.30.0)</td><td width="220"><a href="https://github.com/pdm-project/pdm/security/advisories/GHSA-vcxp-929v-g84h">GHSA-vcxp-929v-g84h</a></td></tr>
+<tr><td width="130">tomcat</td><td width="500">AJP response mix-up: a large non-blocking write could split a response body into the next request on the connection, possibly leaking data from one response to the next (Important, fixed in 11.0.30)</td><td width="220"><a href="https://tomcat.apache.org/security-11.html">CVE-2026-135281</a></td></tr>
+<tr><td width="130">malcontent</td><td width="500">Tar trailing data dropped unscanned on three header forms (incomplete fix of GHSA-fhhv-5r7x-fgjw, fixed in 1.28.5)</td><td width="220"><a href="https://github.com/chainguard-dev/malcontent/security/advisories/GHSA-v8jw-p278-f9xq">GHSA-v8jw-p278-f9xq</a></td></tr>
+<tr><td width="130">dropbear</td><td width="500">authorized_keys permitopen did not restrict Unix stream forwards (direct-streamlocal): a key limited to one host and port could open any Unix socket the account can reach (fixed in 2026.95)</td><td width="220"><a href="https://github.com/mkj/dropbear/pull/505">PR #505</a></td></tr>
+<tr><td width="130">pnpm</td><td width="500">pnpm 12.25.x installs package files after an end-of-archive marker where npm stops reading (fixed in 12.26.0)</td><td width="220"><a href="https://github.com/pnpm/pnpm/security/advisories/GHSA-pr7v-3fmr-r8wp">GHSA-pr7v-3fmr-r8wp</a></td></tr>
+<tr><td width="130">composer</td><td width="500">Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4)</td><td width="220"><a href="https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f">GHSA-9hpw-685q-356f</a></td></tr>
+<tr><td width="130">composer</td><td width="500">A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34)</td><td width="220"><a href="https://github.com/composer/composer/pull/13328">PR #13328</a></td></tr>
+<tr><td width="130">undici</td><td width="500">TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5)</td><td width="220"><a href="https://github.com/nodejs/undici/pull/6332">PR #6332</a></td></tr>
+<tr><td width="130">wiki.js</td><td width="500">Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8)</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6">GHSA-hxh2-wvcj-rmr6</a></td></tr>
+</table>
 
 <details>
 <summary>Show 10 more advisories and fixes</summary>
 
-| package | title | advisory |
-|---|---|---|
-| wiki.js | Users denied a page can still read its comments and annotated passages, and post on it | [GHSA-j3q8-5rjm-f7jv](https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv) |
-| openiddict | Token invalidation bypass due to a race condition in the OpenIddict server stack (fixed in 7.10.1) | [GHSA-7rcv-637m-gmc3](https://github.com/openiddict/openiddict-core/security/advisories/GHSA-7rcv-637m-gmc3) |
-| jsonata | $spread takes built-in and registered functions apart, so a registered function can be called without its signature | [GHSA-hq59-fr42-mc8m](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-hq59-fr42-mc8m) |
-| jsonata | Code execution via the transform operator leaking interpreter internals (the 1.8 line, fixed in 1.8.12) | [GHSA-3x2j-862j-x779](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779) |
-| brotli | Integer overflow in the bundled Brotli C library (CVE-2020-8927; analyst credit) | [GHSA-5v8v-66v8-mwm7](https://github.com/advisories/GHSA-5v8v-66v8-mwm7) |
-| tar | After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry | [GHSA-qm2x-gh7j-rqqf](https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf) |
-| brace-expansion | Unbounded parsing and expansion work causes CPU denial of service | [GHSA-6jwq-xf8q-xcwh](https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6jwq-xf8q-xcwh) |
-| amqplib | Malicious broker can crash the client (frameMax below minimum) and incoming frame sizes are never checked | [GHSA-37f9-7m79-6866](https://github.com/amqp-node/amqplib/security/advisories/GHSA-37f9-7m79-6866) |
-| authentik | Federated JWTs matched to existing users by username | [GHSA-6v2c-352p-ghmw](https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw) |
-| openfga | Incorrect authorization in the ListUsers API with exclusions (fixed in 1.23.0) | [GHSA-ff83-98vv-96mp](https://github.com/openfga/openfga/security/advisories/GHSA-ff83-98vv-96mp) |
+<table>
+<tr><td width="130">wiki.js</td><td width="500">Users denied a page can still read its comments and annotated passages, and post on it</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv">GHSA-j3q8-5rjm-f7jv</a></td></tr>
+<tr><td width="130">openiddict</td><td width="500">Token invalidation bypass due to a race condition in the OpenIddict server stack (fixed in 7.10.1)</td><td width="220"><a href="https://github.com/openiddict/openiddict-core/security/advisories/GHSA-7rcv-637m-gmc3">GHSA-7rcv-637m-gmc3</a></td></tr>
+<tr><td width="130">jsonata</td><td width="500">$spread takes built-in and registered functions apart, so a registered function can be called without its signature</td><td width="220"><a href="https://github.com/jsonata-js/jsonata/security/advisories/GHSA-hq59-fr42-mc8m">GHSA-hq59-fr42-mc8m</a></td></tr>
+<tr><td width="130">jsonata</td><td width="500">Code execution via the transform operator leaking interpreter internals (the 1.8 line, fixed in 1.8.12)</td><td width="220"><a href="https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779">GHSA-3x2j-862j-x779</a></td></tr>
+<tr><td width="130">brotli</td><td width="500">Integer overflow in the bundled Brotli C library (CVE-2020-8927; analyst credit)</td><td width="220"><a href="https://github.com/advisories/GHSA-5v8v-66v8-mwm7">GHSA-5v8v-66v8-mwm7</a></td></tr>
+<tr><td width="130">tar</td><td width="500">After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry</td><td width="220"><a href="https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf">GHSA-qm2x-gh7j-rqqf</a></td></tr>
+<tr><td width="130">brace-expansion</td><td width="500">Unbounded parsing and expansion work causes CPU denial of service</td><td width="220"><a href="https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6jwq-xf8q-xcwh">GHSA-6jwq-xf8q-xcwh</a></td></tr>
+<tr><td width="130">amqplib</td><td width="500">Malicious broker can crash the client (frameMax below minimum) and incoming frame sizes are never checked</td><td width="220"><a href="https://github.com/amqp-node/amqplib/security/advisories/GHSA-37f9-7m79-6866">GHSA-37f9-7m79-6866</a></td></tr>
+<tr><td width="130">authentik</td><td width="500">Federated JWTs matched to existing users by username</td><td width="220"><a href="https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw">GHSA-6v2c-352p-ghmw</a></td></tr>
+<tr><td width="130">openfga</td><td width="500">Incorrect authorization in the ListUsers API with exclusions (fixed in 1.23.0)</td><td width="220"><a href="https://github.com/openfga/openfga/security/advisories/GHSA-ff83-98vv-96mp">GHSA-ff83-98vv-96mp</a></td></tr>
+</table>
 
 </details>
 
@@ -46,35 +47,44 @@ privately to maintainers and published only after a fix ships.
 all npm, 15 as finder and 15 as analyst, July to December 2026. Found through
 ChainGate, supply chain threat detection for the npm ecosystem.
 
-| OSV id | package | role | published |
-|---|---|---|---|
-| [MAL-2026-10165](https://osv.dev/vulnerability/MAL-2026-10165) | @injectivelabs/sdk-ts | analyst | 2026-07-10 |
-| [MAL-2026-11212](https://osv.dev/vulnerability/MAL-2026-11212) | @goodjavascript/dotenv | analyst | 2026-07-30 |
-| [MAL-2026-11656](https://osv.dev/vulnerability/MAL-2026-11656) | @onereach/styles | finder | 2026-08-04 |
-| [MAL-2026-11674](https://osv.dev/vulnerability/MAL-2026-11674) | @or-sdk/base | finder | 2026-08-04 |
-| [MAL-2026-11689](https://osv.dev/vulnerability/MAL-2026-11689) | @or-sdk/discovery | finder | 2026-08-04 |
-| [MAL-2026-11691](https://osv.dev/vulnerability/MAL-2026-11691) | @or-sdk/event-manager | finder | 2026-08-04 |
-| [MAL-2026-11721](https://osv.dev/vulnerability/MAL-2026-11721) | @or-sdk/providers | finder | 2026-08-04 |
-| [MAL-2026-11724](https://osv.dev/vulnerability/MAL-2026-11724) | @or-sdk/sdk-api | finder | 2026-08-04 |
-| [MAL-2026-11755](https://osv.dev/vulnerability/MAL-2026-11755) | @ornikar/eslint-plugin-ornikar | finder | 2026-08-04 |
-| [MAL-2026-11758](https://osv.dev/vulnerability/MAL-2026-11758) | @ornikar/jest-config | finder | 2026-08-04 |
-| [MAL-2026-11870](https://osv.dev/vulnerability/MAL-2026-11870) | @servicetitan/form | finder | 2026-08-04 |
-| [MAL-2026-11889](https://osv.dev/vulnerability/MAL-2026-11889) | @servicetitan/log-service | finder | 2026-08-04 |
-| [MAL-2026-11944](https://osv.dev/vulnerability/MAL-2026-11944) | @servicetitan/tokens | finder | 2026-08-04 |
-| [MAL-2026-11949](https://osv.dev/vulnerability/MAL-2026-11949) | @servicetitan/web-components | finder | 2026-08-04 |
-| [MAL-2026-11977](https://osv.dev/vulnerability/MAL-2026-11977) | picasso-plugin-hammer | finder | 2026-08-04 |
-| [MAL-2026-11978](https://osv.dev/vulnerability/MAL-2026-11978) | picasso-plugin-q | finder | 2026-08-04 |
-| [MAL-2026-11979](https://osv.dev/vulnerability/MAL-2026-11979) | picasso.js | finder | 2026-08-04 |
-| [MAL-2026-18100](https://osv.dev/vulnerability/MAL-2026-18100) | unicode-title-normalizer | analyst | 2026-10-20 |
-| [MAL-2026-18358](https://osv.dev/vulnerability/MAL-2026-18358) | @testsecuiitytestme/cache-helper | analyst | 2026-10-29 |
-| [MAL-2026-18369](https://osv.dev/vulnerability/MAL-2026-18369) | mui-wrapper-x-date-pickers | analyst | 2026-10-29 |
-| [MAL-2026-18370](https://osv.dev/vulnerability/MAL-2026-18370) | mw-communication-client | analyst | 2026-10-29 |
-| [MAL-2026-18371](https://osv.dev/vulnerability/MAL-2026-18371) | mw-test-utils | analyst | 2026-10-29 |
-| [MAL-2026-20107](https://osv.dev/vulnerability/MAL-2026-20107) | vant | analyst | 2026-11-17 |
-| [MAL-2026-21824](https://osv.dev/vulnerability/MAL-2026-21824) | @habibicox10/zapo-id | analyst | 2026-12-11 |
-| [MAL-2026-21825](https://osv.dev/vulnerability/MAL-2026-21825) | @rizzkezi/baileys | analyst | 2026-12-10 |
-| [MAL-2026-21826](https://osv.dev/vulnerability/MAL-2026-21826) | arslanmd-baileys | analyst | 2026-12-12 |
-| [MAL-2026-21827](https://osv.dev/vulnerability/MAL-2026-21827) | danzvip | analyst | 2026-12-10 |
-| [MAL-2026-21828](https://osv.dev/vulnerability/MAL-2026-21828) | @dead.internet.company/hal-assistant | analyst | 2026-12-13 |
-| [MAL-2026-21829](https://osv.dev/vulnerability/MAL-2026-21829) | @gwnshop/zapo | analyst | 2026-12-10 |
-| [MAL-2026-21830](https://osv.dev/vulnerability/MAL-2026-21830) | @l4sagna/hal-assistant | analyst | 2026-12-13 |
+<table>
+<tr><th width="190" align="left">OSV id</th><th width="380" align="left">package</th><th width="130" align="left">role</th><th width="150" align="left">published</th></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-20107">MAL-2026-20107</a></td><td width="380">vant</td><td width="130">analyst</td><td width="150">2026-11-17</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-10165">MAL-2026-10165</a></td><td width="380">@injectivelabs/sdk-ts</td><td width="130">analyst</td><td width="150">2026-07-10</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11944">MAL-2026-11944</a></td><td width="380">@servicetitan/tokens</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11889">MAL-2026-11889</a></td><td width="380">@servicetitan/log-service</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11949">MAL-2026-11949</a></td><td width="380">@servicetitan/web-components</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11979">MAL-2026-11979</a></td><td width="380">picasso.js</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11674">MAL-2026-11674</a></td><td width="380">@or-sdk/base</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11870">MAL-2026-11870</a></td><td width="380">@servicetitan/form</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11978">MAL-2026-11978</a></td><td width="380">picasso-plugin-q</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11724">MAL-2026-11724</a></td><td width="380">@or-sdk/sdk-api</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+</table>
+
+<details>
+<summary>Show 20 more packages</summary>
+
+<table>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21828">MAL-2026-21828</a></td><td width="380">@dead.internet.company/hal-assistant</td><td width="130">analyst</td><td width="150">2026-12-13</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21830">MAL-2026-21830</a></td><td width="380">@l4sagna/hal-assistant</td><td width="130">analyst</td><td width="150">2026-12-13</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21826">MAL-2026-21826</a></td><td width="380">arslanmd-baileys</td><td width="130">analyst</td><td width="150">2026-12-12</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21824">MAL-2026-21824</a></td><td width="380">@habibicox10/zapo-id</td><td width="130">analyst</td><td width="150">2026-12-11</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21825">MAL-2026-21825</a></td><td width="380">@rizzkezi/baileys</td><td width="130">analyst</td><td width="150">2026-12-10</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21827">MAL-2026-21827</a></td><td width="380">danzvip</td><td width="130">analyst</td><td width="150">2026-12-10</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-21829">MAL-2026-21829</a></td><td width="380">@gwnshop/zapo</td><td width="130">analyst</td><td width="150">2026-12-10</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-18358">MAL-2026-18358</a></td><td width="380">@testsecuiitytestme/cache-helper</td><td width="130">analyst</td><td width="150">2026-10-29</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-18369">MAL-2026-18369</a></td><td width="380">mui-wrapper-x-date-pickers</td><td width="130">analyst</td><td width="150">2026-10-29</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-18370">MAL-2026-18370</a></td><td width="380">mw-communication-client</td><td width="130">analyst</td><td width="150">2026-10-29</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-18371">MAL-2026-18371</a></td><td width="380">mw-test-utils</td><td width="130">analyst</td><td width="150">2026-10-29</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-18100">MAL-2026-18100</a></td><td width="380">unicode-title-normalizer</td><td width="130">analyst</td><td width="150">2026-10-20</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11656">MAL-2026-11656</a></td><td width="380">@onereach/styles</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11689">MAL-2026-11689</a></td><td width="380">@or-sdk/discovery</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11691">MAL-2026-11691</a></td><td width="380">@or-sdk/event-manager</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11721">MAL-2026-11721</a></td><td width="380">@or-sdk/providers</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11755">MAL-2026-11755</a></td><td width="380">@ornikar/eslint-plugin-ornikar</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11758">MAL-2026-11758</a></td><td width="380">@ornikar/jest-config</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11977">MAL-2026-11977</a></td><td width="380">picasso-plugin-hammer</td><td width="130">finder</td><td width="150">2026-08-04</td></tr>
+<tr><td width="190"><a href="https://osv.dev/vulnerability/MAL-2026-11212">MAL-2026-11212</a></td><td width="380">@goodjavascript/dotenv</td><td width="130">analyst</td><td width="150">2026-07-30</td></tr>
+</table>
+
+</details>

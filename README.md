@@ -18,7 +18,7 @@ privately to maintainers and published only after a fix ships.
 </table>
 
 <details>
-<summary>Show 10 more advisories and fixes</summary>
+<summary>Show 11 more advisories and fixes</summary>
 
 <table>
 <tr><td width="130">wiki.js</td><td width="500">Users denied a page can still read its comments and annotated passages, and post on it</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-j3q8-5rjm-f7jv">GHSA-j3q8-5rjm-f7jv</a></td></tr>
@@ -26,7 +26,8 @@ privately to maintainers and published only after a fix ships.
 <tr><td width="130">jsonata</td><td width="500">$spread takes built-in and registered functions apart, so a registered function can be called without its signature</td><td width="220"><a href="https://github.com/jsonata-js/jsonata/security/advisories/GHSA-hq59-fr42-mc8m">GHSA-hq59-fr42-mc8m</a></td></tr>
 <tr><td width="130">jsonata</td><td width="500">Code execution via the transform operator leaking interpreter internals (the 1.8 line, fixed in 1.8.12)</td><td width="220"><a href="https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779">GHSA-3x2j-862j-x779</a></td></tr>
 <tr><td width="130">brotli</td><td width="500">Integer overflow in the bundled Brotli C library (CVE-2020-8927; analyst credit)</td><td width="220"><a href="https://github.com/advisories/GHSA-5v8v-66v8-mwm7">GHSA-5v8v-66v8-mwm7</a></td></tr>
-<tr><td width="130">tar</td><td width="500">After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry</td><td width="220"><a href="https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf">GHSA-qm2x-gh7j-rqqf</a></td></tr>
+<tr><td width="130">tar</td><td width="500">On Windows, extract() writes a file through a symbolic link whose target does not exist (fixed in 8.2.2)</td><td width="220"><a href="https://github.com/isaacs/node-tar/security/advisories/GHSA-h4px-73qx-fmc4">CVE-2026-161966</a></td></tr>
+<tr><td width="130">tar</td><td width="500">After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry</td><td width="220"><a href="https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf">CVE-2026-162102</a></td></tr>
 <tr><td width="130">brace-expansion</td><td width="500">Unbounded parsing and expansion work causes CPU denial of service</td><td width="220"><a href="https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6jwq-xf8q-xcwh">GHSA-6jwq-xf8q-xcwh</a></td></tr>
 <tr><td width="130">amqplib</td><td width="500">Malicious broker can crash the client (frameMax below minimum) and incoming frame sizes are never checked</td><td width="220"><a href="https://github.com/amqp-node/amqplib/security/advisories/GHSA-37f9-7m79-6866">GHSA-37f9-7m79-6866</a></td></tr>
 <tr><td width="130">authentik</td><td width="500">Federated JWTs matched to existing users by username</td><td width="220"><a href="https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw">GHSA-6v2c-352p-ghmw</a></td></tr>

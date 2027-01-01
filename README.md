@@ -7,6 +7,7 @@ privately to maintainers and published only after a fix ships.
 <tr><th width="130" align="left">package</th><th width="500" align="left">title</th><th width="220" align="left">advisory</th></tr>
 <tr><td width="130">wiki.js</td><td width="500">Stored XSS in the WaveDrom diagram block: a diagram label runs script in the reader's session, up to administrator takeover (Critical, fixed in 3.13.0)</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-2gg7-cx9p-gw2p">GHSA-2gg7-cx9p-gw2p</a></td></tr>
 <tr><td width="130">penpot</td><td width="500">A password set by someone who never proved the email address survives the owner's own registration (High, fixed in 2.20.2 and 2.19.6)</td><td width="220"><a href="https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p">GHSA-rm42-fgjx-722p</a></td></tr>
+<tr><td width="130">pnpm</td><td width="500">A package tarball can install different files with pnpm 12.23.0 to 12.24.0 than with npm (High, fixed in 12.25.0)</td><td width="220"><a href="https://github.com/pnpm/pnpm/security/advisories/GHSA-fjv5-c46m-mwj3">GHSA-fjv5-c46m-mwj3</a></td></tr>
 <tr><td width="130">outline</td><td width="500">Share page HTML for bot User-Agents carries comment ids and commenter user ids (fixed in 1.14.0)</td><td width="220"><a href="https://github.com/outline/outline/security/advisories/GHSA-q3c4-q79x-38wx">GHSA-q3c4-q79x-38wx</a></td></tr>
 <tr><td width="130">pdm</td><td width="500">pdm sync installs a cached wheel built from an sdist whose hash does not match pdm.lock (fixed in 2.30.0)</td><td width="220"><a href="https://github.com/pdm-project/pdm/security/advisories/GHSA-vcxp-929v-g84h">GHSA-vcxp-929v-g84h</a></td></tr>
 <tr><td width="130">tomcat</td><td width="500">AJP response mix-up: a large non-blocking write could split a response body into the next request on the connection, possibly leaking data from one response to the next (Important, fixed in 11.0.30)</td><td width="220"><a href="https://tomcat.apache.org/security-11.html">CVE-2026-135281</a></td></tr>
@@ -14,13 +15,13 @@ privately to maintainers and published only after a fix ships.
 <tr><td width="130">dropbear</td><td width="500">authorized_keys permitopen did not restrict Unix stream forwards (direct-streamlocal): a key limited to one host and port could open any Unix socket the account can reach (fixed in 2026.95)</td><td width="220"><a href="https://github.com/mkj/dropbear/pull/505">PR #505</a></td></tr>
 <tr><td width="130">pnpm</td><td width="500">pnpm 12.25.x installs package files after an end-of-archive marker where npm stops reading (fixed in 12.26.0)</td><td width="220"><a href="https://github.com/pnpm/pnpm/security/advisories/GHSA-pr7v-3fmr-r8wp">GHSA-pr7v-3fmr-r8wp</a></td></tr>
 <tr><td width="130">composer</td><td width="500">Code execution via script commands in an untrusted project despite --no-plugins and --no-scripts (fixed in 2.11.4)</td><td width="220"><a href="https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f">GHSA-9hpw-685q-356f</a></td></tr>
-<tr><td width="130">composer</td><td width="500">A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34)</td><td width="220"><a href="https://github.com/composer/composer/pull/13328">PR #13328</a></td></tr>
 </table>
 
 <details>
-<summary>Show 15 more advisories and fixes</summary>
+<summary>Show 16 more advisories and fixes</summary>
 
 <table>
+<tr><td width="130">composer</td><td width="500">A project's vendor/composer/installed.php read by InstalledVersions without validation when a plugin queries it (hardening, fixed in 2.11.4 and 2.2.34)</td><td width="220"><a href="https://github.com/composer/composer/pull/13328">PR #13328</a></td></tr>
 <tr><td width="130">undici</td><td width="500">TLS server name not verified through proxies (ProxyAgent CONNECT tunnel, SOCKS5)</td><td width="220"><a href="https://github.com/nodejs/undici/pull/6332">PR #6332</a></td></tr>
 <tr><td width="130">wiki.js</td><td width="500">Edit suggestion notifications still name pages the reviewer may not read (incomplete fix of GHSA-74j8)</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-hxh2-wvcj-rmr6">GHSA-hxh2-wvcj-rmr6</a></td></tr>
 <tr><td width="130">wiki.js</td><td width="500">Data rooms: a link made within seconds of a removal shows its holder the removed text as a recovery copy (fixed in 3.13.0)</td><td width="220"><a href="https://github.com/requarks/wiki/security/advisories/GHSA-8wh5-f2f4-qjfv">GHSA-8wh5-f2f4-qjfv</a></td></tr>
